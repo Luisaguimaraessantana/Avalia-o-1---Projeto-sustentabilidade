@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #f9f9f5;
+    color: #2e2e2e;
+}
+
+/* Header */
+header.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #3b5d3a;
+    color: #fff;
+    padding: 15px 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e9e9e9;
+    margin-left: 25px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #cde8b9;
+}
+
+nav a.ativo {
+    font-weight: bold;
+    color: #a8e6a3;
+}
+
+/* Hero */
+.hero.nova {
+    background: linear-gradient(to right, #dce7d1, #f3efe1);
+    padding: 100px 50px;
+    text-align: center;
+}
+
+.hero.nova h1 {
+    font-size: 2.6em;
+    color: #2e5231;
+    margin-bottom: 15px;
+}
+
+.hero.nova p {
+    font-size: 1.2em;
+    color: #3f3f3f;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background-color: #3b5d3a;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: #4c7a4a;
+    transform: translateY(-2px);
+}
+
+/* Destaques */
+.destaques {
+    text-align: center;
+    padding: 70px 50px;
+    background-color: #fff;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background-color: #f6f6f2;
+    border-radius: 15px;
+    width: 28%;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+/* Sobre */
+.sobre.nova {
+    background-color: #f0f4ef;
+    padding: 70px 50px;
+}
+
+.sobre-bloco {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 50px 0;
+    flex-wrap: wrap;
+}
+
+.sobre-bloco.inverso {
+    flex-direction: row-reverse;
+}
+
+.sobre-bloco img {
+    width: 45%;
+    border-radius: 15px;
+}
+
+.sobre-bloco .texto {
+    width: 45%;
+    text-align: left;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #3b5d3a;
+    color: white;
+    padding: 25px 0;
+    margin-top: 60px;
+    font-size: 0.9em;
+}
